@@ -1,0 +1,6 @@
+{
+  "name": "Undangan Pernikahan Digital",
+  "description": "Undangan pernikahan digital yang elegan dan interaktif dengan animasi premium, hitung mundur, galeri foto, kisah cinta, dan formulir RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
